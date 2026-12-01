@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cybersécurité · Kit numérique</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🛡️%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="prog"></div>
+<header class="top"><div class="in"><a class="logo" href="index.html" data-p="accueil"><b>🛡️</b>Kit numérique</a><div class="mn"><a href="index.html" data-p="accueil">Accueil</a><a href="m365.html" data-p="m365">Microsoft 365</a><a href="ad.html" data-p="ad">Active Directory</a><a href="glpi.html" data-p="glpi">GLPI</a><a href="cyber.html" data-p="cyber" class="on">Cybersécurité</a><a href="aide.html" data-p="aide">Quiz & aide</a></div></div></header>
+<main class="wrap">
+<div class="ph"><div class="crumb"><a href="index.html" data-p="accueil" style="color:inherit">Accueil</a> › Cybersécurité</div><h1>Cybersécurité : les bons réflexes</h1><p class="lead">Repérer un faux mail, vérifier un nom de domaine et protéger ses comptes au quotidien.</p></div><section id="phish">
+<h2>🎣 Anatomie d’un faux mail</h2>
+<p class="sub">Trouvez les 5 pièges (numéros rouges).</p>
+<div class="mail">
+<div class="hd"><b>De :</b> Microsoft Support &lt;no-reply@micr0soft-secure.xyz&gt; <span class="pin">1</span><br><b>Objet :</b> ⚠️ Compte suspendu sous 24 h ! <span class="pin">2</span></div>
+<div class="bd">
+Cher client, <span class="pin">3</span><br>Votre boîte mail est pleine. Cliquez pour éviter la suppression.<br>
+<span class="btnfake">Vérifier mon compte</span> <span class="pin">4</span><br>
+<small>📎 facture_urgente.zip</small> <span class="pin">5</span>
+</div>
+</div>
+<div class="flags">
+<div class="flag"><span class="pin">1</span>Expéditeur bizarre : faute dans le domaine</div>
+<div class="flag"><span class="pin">2</span>Urgence & menace pour vous faire paniquer</div>
+<div class="flag"><span class="pin">3</span>Message générique, pas votre nom</div>
+<div class="flag"><span class="pin">4</span>Bouton : survolez, le vrai lien est différent</div>
+<div class="flag"><span class="pin">5</span>Pièce jointe inattendue (.zip, .exe)</div>
+</div>
+</section><section id="domain">
+<h2>🔍 Lire le nom de domaine</h2>
+<p class="sub">Regardez ce qui est juste avant le premier « / » ou après le « @ ».</p>
+<div class="dom">
+<div class="y">✅ contact@microsoft.com</div>
+<div class="n">❌ contact@micr<mark>0</mark>soft.com</div>
+<div class="n">❌ contact@micro<mark>s0ft</mark>.com</div>
+<div class="n">❌ support@microsoft<mark>-secure.xyz</mark></div>
+<div class="n">❌ microsoft.com<mark>.alerte-compte.ru</mark>/login</div>
+</div>
+<div class="rule">Le vrai domaine = les derniers mots avant la fin (.com, .fr). Tout ce qui est devant le dernier point est suspect.</div>
+</section><section id="stop">
+<h2>🛑 Le réflexe S.T.O.P.</h2>
+<p class="sub">Un doute ? Quatre gestes.</p>
+<div class="stop">
+<div class="card"><b>S</b><span class="ic">✋</span>Stoppez. Ne cliquez pas.</div>
+<div class="card"><b>T</b><span class="ic">🔎</span>Testez l’expéditeur et le domaine.</div>
+<div class="card"><b>O</b><span class="ic">📞</span>Obtenez confirmation par un autre canal.</div>
+<div class="card"><b>P</b><span class="ic">🚩</span>Prévenez le service IT, signalez.</div>
+</div>
+<div class="ban">🚨 Un doute sur un mail ? Contactez immédiatement le service IT, sans attendre.<small>Ne cliquez pas, ne répondez pas, ne transférez pas. Déjà cliqué ? Prévenez l’IT tout de suite : plus c’est rapide, moins il y a de dégâts.</small></div>
+</section><section id="hygiene">
+<h2>🔐 Hygiène numérique</h2>
+<p class="sub">Six habitudes qui changent tout.</p>
+<div class="grid">
+<button class="card hy" data-k="mfa"><span class="ic">📱</span><b>MFA activée</b><small>Double validation</small></button>
+<button class="card hy" data-k="mdp"><span class="ic">🔑</span><b>Phrase de passe</b><small>Longue, unique</small></button>
+<button class="card hy" data-k="maj"><span class="ic">🔄</span><b>Mises à jour</b><small>Windows & apps</small></button>
+<button class="card hy" data-k="lock"><span class="ic">🔒</span><b>Poste verrouillé</b><small>Quand je pars</small></button>
+<button class="card hy" data-k="save"><span class="ic">☁️</span><b>Sauvegarde</b><small>Dans OneDrive</small></button>
+<button class="card hy" data-k="rep"><span class="ic">🚩</span><b>Je signale</b><small>Sans honte</small></button>
+</div>
+<p class="sub" style="margin-top:10px">👆 Touchez une carte pour voir comment faire.</p>
+<div id="panel2" class="panel"></div>
+</section><div class="pg"><a class="btn s" href="glpi.html" data-p="glpi">← GLPI</a><a class="btn p" href="aide.html" data-p="aide">Quiz & aide →</a></div>
+</main>
+<footer class="ft">Kit numérique · conçu par Malick Ndiaye (MaoHackk)<br>Un guide simple pour mieux utiliser le numérique au travail.</footer>
+<script src="app.js"></script>
+</body>
+</html>
